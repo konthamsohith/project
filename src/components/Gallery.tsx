@@ -19,7 +19,7 @@ export default function Gallery() {
       title: "Fashion Brand Campaign",
       category: "reels",
       thumbnail:
-        "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg",
+        "https://ik.imagekit.io/ji2lkjg53/tools.png",
       // views: "1.8M",
       videoUrl: "https://ik.imagekit.io/ji2lkjg53/_tools1_1.mp4",
     },
